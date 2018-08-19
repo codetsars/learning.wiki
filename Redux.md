@@ -1,5 +1,4 @@
 # Redux
-#programming/redux
 
 - Webpack config (common dependencies)
 - Redux

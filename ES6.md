@@ -1,5 +1,4 @@
 # ES6
-#programming/es6
 
 * `let` is similar to `var` but `let` has scope
 ```javascript
