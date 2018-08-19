@@ -1,0 +1,1 @@
+# Notes for JavaScript fundamentals before learning React
